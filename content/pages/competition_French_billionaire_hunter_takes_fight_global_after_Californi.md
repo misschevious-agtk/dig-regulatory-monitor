@@ -2,7 +2,7 @@
 title: French billionaire hunter takes fight global after California tax defeat
 category: competition
 source: Politico Tech
-date: 29 November 2026
+date: 30 November 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---

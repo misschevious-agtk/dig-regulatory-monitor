@@ -2,7 +2,7 @@
 title: Google halts Belgian data center construction amid permit dispute
 category: regulatory
 source: Politico Tech
-date: 29 November 2026
+date: 30 November 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---

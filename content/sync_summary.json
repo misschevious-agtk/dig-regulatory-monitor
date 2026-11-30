@@ -1,21 +1,19 @@
 {
-  "last_sync": "2026-11-29T15:17:22.014480Z",
+  "last_sync": "2026-11-30T18:44:47.390273Z",
   "changed_files": [
-    "ai_Grand_Theft_Auto_VI_is_here__The_EU_has_6_reasons_to_pay_att.md",
     "competition_French_billionaire_hunter_takes_fight_global_after_Californi.md",
     "competition_Global_left_rallies_in_Paris_to_make__not_so_radical__case_f.md",
-    "ip_EU_Commission_accused_of_withholding_emails_on_killing_paten.md",
-    "privacy_Dutch_resist_US_bid_to_tighten_semiconductor_export_controls.md",
-    "privacy_Irish_regulator_stops_X_training_AI_with_data_gathered_by_ag.md",
     "privacy_Snowden_on_steroids__AI_agents_in_phones_trigger_surveillanc.md",
-    "privacy_Startups_call_on_Commission_to_salvage_or_scrap_EU_Inc_propo.md",
+    "privacy_Spain_s_right_turn__What_a_PP-Vox_government_would_mean_for_.md",
+    "regulatory_Budget_summit_walkout_leaves_EU_one_month_to_salvage_deal.md",
     "regulatory_Costa_cuts_proposed_EU_budget_by__44B.md",
     "regulatory_Costa_eyes_tax_on_Big_Tech_to_boost_EU_budget_after_Trump_s_.md",
-    "regulatory_EU_Commission_eyes_rule_change_to_retaliate_faster_against_C.md",
     "regulatory_EU_Commission_wants__50B_fund_to_keep_tech_European.md",
+    "regulatory_EU_leaders_brave_clash_with_Trump_over_tech_tax__defense__Uk.md",
+    "regulatory_EU_rallies_behind_Dutch_in_opposing_US_chip_export_bill.md",
     "regulatory_EU_rejects_Trump_s_case_for_new_tariffs.md",
     "regulatory_Effort_to_regulate__killer_robots__delayed_to_2028.md",
-    "regulatory_Germany__Austria_demand_TikTok_s_European_platform_be_sold_t.md",
+    "regulatory_Europe_fears_China_s_new_electric_aircraft__changes_everythi.md",
     "regulatory_Germany_says_investors_ready_to_spend__25B_to_buy_TikTok_Eur.md",
     "regulatory_Google_halts_Belgian_data_center_construction_amid_permit_di.md",
     "regulatory_How_to_watch_the_UK-EU_summit_like_a_pro.md",
@@ -23,16 +21,18 @@
     "regulatory_Parliament_clears_7_EU_budget_files_for_negotiations.md",
     "regulatory_Quantum_may_be_a_bigger_security_risk_than_AI__Europe_s_got_.md",
     "regulatory_Right-wing_revolt_threatens_to_bog_down_EU_budget.md",
+    "regulatory_Study_shows_stark_differences_in_how_much_EU_countries_depen.md",
     "regulatory_The_web_is_held_together_by_volunteers__AI_could_tear_it_apa.md",
-    "regulatory_Why_depth_beats_breadth_in_Europe_s_hunt_for_an_AI_edge.md",
+    "regulatory_US_warns_EU_leaders_against_Big_Tech_tax.md",
+    "regulatory_We_d_be__stupid__not_to__Poland_defends__300M_military_AI_de.md",
     "regulatory__It_s_just_a_circus___Founders_clash_with_notaries_over_new_.md"
   ],
   "total_changed": 25,
   "total_articles": 24,
   "by_category": {
     "competition": 2,
-    "privacy": 4,
-    "ip": 1,
-    "regulatory": 17
+    "privacy": 2,
+    "ip": 0,
+    "regulatory": 20
   }
 }
