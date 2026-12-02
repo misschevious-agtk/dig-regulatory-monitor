@@ -2,7 +2,7 @@
 title: EU rejects Trump’s case for new tariffs
 category: regulatory
 source: Politico Tech
-date: 30 November 2026
+date: 2 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

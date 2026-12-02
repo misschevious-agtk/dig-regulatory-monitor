@@ -2,7 +2,7 @@
 title: ‘It’s just a circus’: Founders clash with notaries over new EU startup law
 category: regulatory
 source: Politico Tech
-date: 30 November 2026
+date: 2 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

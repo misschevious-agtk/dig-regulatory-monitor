@@ -4,27 +4,27 @@
       "title": "Global left rallies in Paris to make ‘not so radical’ case for taxing billionaires",
       "body": "Politicians from Europe and the U.S. gathered at Gabriel Zucman’s summit to challenge the power of the super-rich — but few are in a position to act.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
       ]
     },
     {
-      "title": "French billionaire hunter takes fight global after California tax defeat",
-      "body": "Gabriel Zucman is rallying politicians in Paris behind his campaign to tax the super-rich. But can he overcome the billionaires and political leaders standing in his way?",
+      "title": "Macron ‘waiting for clarification’ from US on Nvidia’s Huang",
+      "body": "In an interview with POLITICO, the French president said he doesn’t see a security risk for France regarding the Nvidia CEO.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
-        "Regulatory"
+        "US"
       ]
     },
     {
       "title": "Spain’s right turn: What a PP-Vox government would mean for Madrid — and Brussels",
       "body": "A right-wing coalition in Spain following the Nov. 29 snap election would change the country’s stance on policy areas from data centers to bullfighting.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "NL"
@@ -34,17 +34,17 @@
       "title": "Snowden on steroids: AI agents in phones trigger surveillance fears",
       "body": "AI agents have already proven to be a cybersecurity risk. Now the privacy world is sounding the alarm.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Data & Privacy"
       ]
     },
     {
-      "title": "EU rallies behind Dutch in opposing US chip export bill",
-      "body": "The Netherlands has recruited support against a U.S. bill that could extend Washington’s chipmaking equipment export controls to European companies.",
+      "title": "Meta agrees to EU demands on reporting illegal content",
+      "body": "Meta has agreed to make content reports available in two clicks, as opposed to the 11 to 20 previously required.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -56,17 +56,7 @@
       "title": "Global left rallies in Paris to make ‘not so radical’ case for taxing billionaires",
       "body": "Politicians from Europe and the U.S. gathered at Gabriel Zucman’s summit to challenge the power of the super-rich — but few are in a position to act.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "Regulatory"
-      ]
-    },
-    {
-      "title": "French billionaire hunter takes fight global after California tax defeat",
-      "body": "Gabriel Zucman is rallying politicians in Paris behind his campaign to tax the super-rich. But can he overcome the billionaires and political leaders standing in his way?",
-      "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -75,10 +65,20 @@
   ],
   "privacy": [
     {
+      "title": "Macron ‘waiting for clarification’ from US on Nvidia’s Huang",
+      "body": "In an interview with POLITICO, the French president said he doesn’t see a security risk for France regarding the Nvidia CEO.",
+      "source": "Politico Tech",
+      "date": "2 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "US"
+      ]
+    },
+    {
       "title": "Spain’s right turn: What a PP-Vox government would mean for Madrid — and Brussels",
       "body": "A right-wing coalition in Spain following the Nov. 29 snap election would change the country’s stance on policy areas from data centers to bullfighting.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "NL"
@@ -88,20 +88,61 @@
       "title": "Snowden on steroids: AI agents in phones trigger surveillance fears",
       "body": "AI agents have already proven to be a cybersecurity risk. Now the privacy world is sounding the alarm.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Data & Privacy"
       ]
     }
   ],
-  "ip": [],
+  "ip": [
+    {
+      "title": "Meta agrees to EU demands on reporting illegal content",
+      "body": "Meta has agreed to make content reports available in two clicks, as opposed to the 11 to 20 previously required.",
+      "source": "Politico Tech",
+      "date": "2 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "EU"
+      ]
+    }
+  ],
   "regulatory": [
     {
-      "title": "EU rallies behind Dutch in opposing US chip export bill",
-      "body": "The Netherlands has recruited support against a U.S. bill that could extend Washington’s chipmaking equipment export controls to European companies.",
+      "title": "Europe’s digital oxygen",
+      "body": "Why mobile connectivity will define European ambition.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "Regulatory"
+      ]
+    },
+    {
+      "title": "Q&A: Inside the fight against AI-powered travel fraud",
+      "body": "Timely information-sharing and cross-border coordination require collective action, says Booking.com’s Chief Security Officer Marnie Wilking.",
+      "source": "Politico Tech",
+      "date": "2 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "Regulatory"
+      ]
+    },
+    {
+      "title": "Who controls Europe’s satellite future",
+      "body": "IRIS² is designed to strengthen Europe’s satellite connectivity. But its strategic value will depend just as much on who manages the infrastructure behind it.",
+      "source": "Politico Tech",
+      "date": "2 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "Regulatory"
+      ]
+    },
+    {
+      "title": "Why bid to force TikTok Europe sale doesn’t add up",
+      "body": "Pulling off a U.S.-style takeover of TikTok’s EU operations would require powers that Brussels and national capitals don’t have, legal experts say.",
+      "source": "Politico Tech",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -111,17 +152,27 @@
       "title": "Google halts Belgian data center construction amid permit dispute",
       "body": "Regional authorities have accused the U.S. tech giant of illegal construction on its Walloon data center.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
       ]
     },
     {
+      "title": "Germany studies Ukraine to sharpen its war-fighting skills",
+      "body": "Berlin wants to acquire Ukrainian weapons, harness battlefield data and learn from soldiers as Kyiv shifts to becoming.",
+      "source": "Politico Tech",
+      "date": "2 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "DE"
+      ]
+    },
+    {
       "title": "We’d be ‘stupid’ not to: Poland defends $300M military AI deal with Palantir",
       "body": "Poland’s defense minister said it would be “wrong” not to use the software, despite concerns over reliance on American technology.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -131,7 +182,7 @@
       "title": "Budget summit walkout leaves EU one month to salvage deal",
       "body": "No one expected an agreement at Thursday’s gathering — but the scale of division caused leaders to depart visibly shocked and angry.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -141,7 +192,7 @@
       "title": "EU leaders brave clash with Trump over tech tax, defense, Ukraine",
       "body": "European governments are now more willing to take on the U.S. president: ‘What do we have to lose?’",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -151,7 +202,7 @@
       "title": "US warns EU leaders against Big Tech tax",
       "body": "Washington’s opposition to the idea of a bloc-wide digital services tax complicates efforts to find new revenue sources for the EU’s €2 trillion budget.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Fine",
@@ -162,7 +213,7 @@
       "title": "Study shows stark differences in how much EU countries depend on US Big Tech",
       "body": "More than 78% of Malta’s national public service websites depend on U.S. tech, compared to less than 3% of Germany’s.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -172,7 +223,7 @@
       "title": "EU rejects Trump’s case for new tariffs",
       "body": "Brussels disputes Washington’s finding that Europe is fueling global industrial overcapacity as the U.S. proposes a 15% levy.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -182,7 +233,7 @@
       "title": "Parliament clears 7 EU budget files for negotiations",
       "body": "The vote headed off a possible challenge from the far right.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -192,7 +243,7 @@
       "title": "EU Commission wants €50B fund to keep tech European",
       "body": "The Sovereign Tech Equity Fund will hinge on the next seven-year budget to catch up the U.S. and China.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Fine",
@@ -203,7 +254,7 @@
       "title": "Europe fears China’s new electric aircraft ‘changes everything’",
       "body": "The unveiling of a battery-powered plane by Chinese manufacturer COMAC has sparked concerns among European manufacturers.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "CN"
@@ -213,7 +264,7 @@
       "title": "Quantum may be a bigger security risk than AI. Europe’s got a plan.",
       "body": "As the EU unveils its Quantum Act, the tech industry must begin to face the risk of encryption coming undone.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -223,7 +274,7 @@
       "title": "Merz to meet Pope Leo, Meloni in Rome",
       "body": "The German chancellor and Pope Leo are expected to discuss human dignity, AI and Ukraine.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -233,7 +284,7 @@
       "title": "Right-wing revolt threatens to bog down EU budget",
       "body": "A Patriots for Europe official said several other delegations could back a challenge that would slow down budget talks in the European Parliament.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -243,7 +294,7 @@
       "title": "‘It’s just a circus’: Founders clash with notaries over new EU startup law",
       "body": "Brussels wants to make it easier to set up and fund startups across Europe. But notaries warn its proposed law could open the door to fraud and litigation.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -253,52 +304,10 @@
       "title": "Effort to regulate ‘killer robots’ delayed to 2028",
       "body": "Russia blocked the talks, but other countries were also opposed.",
       "source": "Politico Tech",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
-      ]
-    },
-    {
-      "title": "Costa cuts proposed EU budget by €44B",
-      "body": "Brussels plans a tax on Big Tech to raise billions for the next budget cycle.",
-      "source": "Politico Tech",
-      "date": "30 November 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "Fine",
-        "EU"
-      ]
-    },
-    {
-      "title": "Germany says investors ready to spend €25B to buy TikTok Europe",
-      "body": "Germany and Austria floated the initiative earlier this week, citing concerns about the Chinese-owned company’s influence on European democracy.",
-      "source": "Politico Tech",
-      "date": "30 November 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "Fine",
-        "DE"
-      ]
-    },
-    {
-      "title": "How to watch the UK-EU summit like a pro",
-      "body": "After more than two years of talks, can London and Brussels finally agree on a reset? Here’s what to look out for as their leaders meet.",
-      "source": "Politico Tech",
-      "date": "30 November 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "EU"
-      ]
-    },
-    {
-      "title": "Costa eyes tax on Big Tech to boost EU budget after Trump’s poor midterms showing",
-      "body": "Supporters of the levy say the Republicans’ recent defeat finally opens an opportunity.",
-      "source": "Politico Tech",
-      "date": "30 November 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "EU"
       ]
     }
   ]

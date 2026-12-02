@@ -2,7 +2,7 @@
 title: Global left rallies in Paris to make ‘not so radical’ case for taxing billionaires
 category: competition
 source: Politico Tech
-date: 30 November 2026
+date: 2 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---
