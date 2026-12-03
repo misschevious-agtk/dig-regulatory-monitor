@@ -2,7 +2,7 @@
 title: We’d be ‘stupid’ not to: Poland defends $300M military AI deal with Palantir
 category: regulatory
 source: Politico Tech
-date: 2 December 2026
+date: 3 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---

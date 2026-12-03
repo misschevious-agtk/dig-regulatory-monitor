@@ -2,7 +2,7 @@
 title: Snowden on steroids: AI agents in phones trigger surveillance fears
 category: privacy
 source: Politico Tech
-date: 2 December 2026
+date: 3 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Data & Privacy
 ---

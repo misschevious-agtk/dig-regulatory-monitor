@@ -2,7 +2,7 @@
 title: Budget summit walkout leaves EU one month to salvage deal
 category: regulatory
 source: Politico Tech
-date: 2 December 2026
+date: 3 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---
