@@ -2,7 +2,7 @@
 title: Meta agrees to EU demands on reporting illegal content
 category: ip
 source: Politico Tech
-date: 3 December 2026
+date: 4 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

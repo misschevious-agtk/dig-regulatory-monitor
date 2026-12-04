@@ -2,7 +2,7 @@
 title: Macron ‘waiting for clarification’ from US on Nvidia’s Huang
 category: privacy
 source: Politico Tech
-date: 2 December 2026
+date: 4 December 2026
 url: https://www.politico.eu/section/technology/
 tags: US
 ---
