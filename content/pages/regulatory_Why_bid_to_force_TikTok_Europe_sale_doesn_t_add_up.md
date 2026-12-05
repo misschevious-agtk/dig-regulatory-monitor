@@ -2,7 +2,7 @@
 title: Why bid to force TikTok Europe sale doesn’t add up
 category: regulatory
 source: Politico Tech
-date: 4 December 2026
+date: 5 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

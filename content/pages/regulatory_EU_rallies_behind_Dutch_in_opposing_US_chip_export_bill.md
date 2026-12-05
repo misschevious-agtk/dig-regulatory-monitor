@@ -2,7 +2,7 @@
 title: EU rallies behind Dutch in opposing US chip export bill
 category: regulatory
 source: Politico Tech
-date: 4 December 2026
+date: 5 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---
