@@ -2,7 +2,7 @@
 title: EU leaders offer Parliament a budget sweetener. MEPs could still sink it.
 category: regulatory
 source: Politico Tech
-date: 5 December 2026
+date: 6 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

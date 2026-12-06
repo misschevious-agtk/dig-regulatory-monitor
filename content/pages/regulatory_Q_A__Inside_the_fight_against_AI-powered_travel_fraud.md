@@ -2,7 +2,7 @@
 title: Q&A: Inside the fight against AI-powered travel fraud
 category: regulatory
 source: Politico Tech
-date: 5 December 2026
+date: 6 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---

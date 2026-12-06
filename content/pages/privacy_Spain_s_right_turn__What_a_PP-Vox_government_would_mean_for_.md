@@ -2,7 +2,7 @@
 title: Spain’s right turn: What a PP-Vox government would mean for Madrid — and Brussels
 category: privacy
 source: Politico Tech
-date: 5 December 2026
+date: 6 December 2026
 url: https://www.politico.eu/section/technology/
 tags: NL
 ---
