@@ -2,7 +2,7 @@
 title: Europe’s digital oxygen
 category: regulatory
 source: Politico Tech
-date: 8 December 2026
+date: 9 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---
