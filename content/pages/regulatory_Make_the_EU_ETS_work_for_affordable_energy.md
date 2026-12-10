@@ -2,7 +2,7 @@
 title: Make the EU ETS work for affordable energy
 category: regulatory
 source: Politico Tech
-date: 9 December 2026
+date: 10 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

@@ -2,7 +2,7 @@
 title: ‘Ridiculous’: French tech titans lash out at Silicon Valley founder
 category: privacy
 source: Politico Tech
-date: 9 December 2026
+date: 10 December 2026
 url: https://www.politico.eu/section/technology/
 tags: FR
 ---

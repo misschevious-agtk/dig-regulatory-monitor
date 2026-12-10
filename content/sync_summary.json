@@ -1,8 +1,7 @@
 {
-  "last_sync": "2026-12-09T20:15:28.071970Z",
+  "last_sync": "2026-12-10T22:10:37.988966Z",
   "changed_files": [
     "ai_EU_ministers_call_for_global_AI_safety_pact_after_new_Anthro.md",
-    "ip_Meta_agrees_to_EU_demands_on_reporting_illegal_content.md",
     "privacy_Chip_industry_pays_the_price_as_Nvidia_fallout_mounts.md",
     "privacy_Europe_prepared_for_Trump_s_next_trade_attack__It_actually_c.md",
     "privacy_Macron__waiting_for_clarification__from_US_on_Nvidia_s_Huang.md",
@@ -17,22 +16,23 @@
     "regulatory_Digital_tax_is__peanuts__for_Big_Tech__EU_competition_chief_.md",
     "regulatory_Dire_US_encryption_warnings_leave_Europe_out_of_the_loop.md",
     "regulatory_EU_Commission_networks_go_down__leaving_officials_in_digital.md",
-    "regulatory_EU_leaders_offer_Parliament_a_budget_sweetener__MEPs_could_s.md",
-    "regulatory_EU_moves_to_loosen_China_s_grip_on_its_supply_chains.md",
-    "regulatory_EU_must_lead_on_robotics__Commission_AI_envoy_says.md",
-    "regulatory_EU_rallies_behind_Dutch_in_opposing_US_chip_export_bill.md",
+    "regulatory_EU_brings_Amazon_and_Microsoft_cloud_businesses_under_its_Bi.md",
+    "regulatory_EU_plans_carve-outs_on_AI_monitoring_of_workers___brain_data.md",
+    "regulatory_EU_readies_new_trade_shield_in_case_China_talks_fail.md",
     "regulatory_Europe_s__nudifier__ban_tests_limits_of_policing_AI-powered_.md",
-    "regulatory_Europe_s_digital_oxygen.md",
     "regulatory_European_and_US_tech_lobbies_join_forces_to_block_EU_digital.md",
     "regulatory_Make_the_EU_ETS_work_for_affordable_energy.md",
-    "regulatory_Tusk_says_Israeli_spyware_firm_had__full_access__to_Polish_s.md"
+    "regulatory_Meta_launches_AI_assistant_Muse_in_EU.md",
+    "regulatory_Tusk_says_Israeli_spyware_firm_had__full_access__to_Polish_s.md",
+    "regulatory_US_encryption_push_unnerves_Europe_s_cybersecurity_apparatus.md",
+    "regulatory_Von_der_Leyen__Costa_to_meet_China_s_Xi_Jinping_Sunday.md"
   ],
   "total_changed": 25,
   "total_articles": 24,
   "by_category": {
     "competition": 0,
     "privacy": 6,
-    "ip": 1,
-    "regulatory": 17
+    "ip": 0,
+    "regulatory": 18
   }
 }
