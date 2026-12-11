@@ -4,7 +4,7 @@
       "title": "Microsoft enabling surveillance of Palestinians via Dutch data center, complaint claims",
       "body": "Rights groups are filing a request for a privacy probe into biometric data of Palestinians they say is held in the Netherlands.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Data & Privacy",
@@ -16,7 +16,7 @@
       "title": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
       "body": "The MATCH Act could create major problems for the European semiconductor supply chain, including the Netherlands’ tech giant ASML.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "US"
@@ -26,7 +26,7 @@
       "title": "‘Ridiculous’: French tech titans lash out at Silicon Valley founder",
       "body": "“Keep the insults coming,” one venture capitalist quipped in response to statements that France is ”irrelevant” on tech.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "FR"
@@ -36,7 +36,7 @@
       "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress.",
       "body": "A bipartisan U.S. push to tighten chip export controls threatens Europe’s top semiconductor firms. Brussels is getting little help from the White House.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -46,7 +46,7 @@
       "title": "Chip industry pays the price as Nvidia fallout mounts",
       "body": "Jensen Huang’s scandal is putting the whole semiconductor sector in a political bind.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -59,7 +59,7 @@
       "title": "Microsoft enabling surveillance of Palestinians via Dutch data center, complaint claims",
       "body": "Rights groups are filing a request for a privacy probe into biometric data of Palestinians they say is held in the Netherlands.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Data & Privacy",
@@ -71,7 +71,7 @@
       "title": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
       "body": "The MATCH Act could create major problems for the European semiconductor supply chain, including the Netherlands’ tech giant ASML.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "US"
@@ -81,7 +81,7 @@
       "title": "‘Ridiculous’: French tech titans lash out at Silicon Valley founder",
       "body": "“Keep the insults coming,” one venture capitalist quipped in response to statements that France is ”irrelevant” on tech.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "FR"
@@ -91,7 +91,7 @@
       "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress.",
       "body": "A bipartisan U.S. push to tighten chip export controls threatens Europe’s top semiconductor firms. Brussels is getting little help from the White House.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -101,7 +101,7 @@
       "title": "Chip industry pays the price as Nvidia fallout mounts",
       "body": "Jensen Huang’s scandal is putting the whole semiconductor sector in a political bind.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -111,7 +111,7 @@
       "title": "Macron ‘waiting for clarification’ from US on Nvidia’s Huang",
       "body": "In an interview with POLITICO, the French president said he doesn’t see a security risk for France regarding the Nvidia CEO.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "US"
@@ -121,10 +121,30 @@
   "ip": [],
   "regulatory": [
     {
-      "title": "Von der Leyen, Costa to meet China’s Xi Jinping Sunday",
-      "body": "The rendezvous comes on the heels of a new EU trade defense package unveiled this week, aimed squarely at China.",
+      "title": "US lawmakers push back against proposed EU tech tax",
+      "body": "A bipartisan letter from US House members wants António Costa to take the digital levy out of the latest EU budget proposal.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "EU"
+      ]
+    },
+    {
+      "title": "EU moves to loosen China’s grip on its supply chains",
+      "body": "Brussels wants to reduce Europe’s reliance on single suppliers and make it easier to retaliate against hostile trade actions.",
+      "source": "Politico Tech",
+      "date": "11 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "EU"
+      ]
+    },
+    {
+      "title": "Encryption crisis sparks warning over Europe’s digital ID",
+      "body": "EU shouldn’t spend money on “technology that can be hackable by Russia right away,” says Estonian minister.",
+      "source": "Politico Tech",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -134,7 +154,7 @@
       "title": "EU plans carve-outs on AI monitoring of workers’ ‘brain data’",
       "body": "Employers could use brain-scanning devices to monitor fatigue, but not a worker’s productivity, under drafts of the upcoming Quality Jobs Act.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -144,7 +164,7 @@
       "title": "EU brings Amazon and Microsoft cloud businesses under its Big Tech law",
       "body": "Brussels acts as the Trump administration targets EU digital enforcement.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -154,7 +174,7 @@
       "title": "US encryption push unnerves Europe’s cybersecurity apparatus",
       "body": "Digital security may ultimately wind up fully in Washington’s hands.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "US"
@@ -164,7 +184,7 @@
       "title": "Meta launches AI assistant Muse in EU",
       "body": "The European Commission said Meta had informed it in advance of Muse’s release in the EU.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "AI / Antitrust",
@@ -175,7 +195,7 @@
       "title": "EU readies new trade shield in case China talks fail",
       "body": "Emboldened by a deal on hybrid vehicles, Brussels is seeking more concessions from Beijing — and preparing to retaliate if talks break down.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -185,7 +205,7 @@
       "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says",
       "body": "Democrat Ruben Gallego says lawmakers may leave the controversial measure out of the annual defense package as they work to iron out details.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -195,7 +215,7 @@
       "title": "Big Tech sets new AI ‘principles’ with King Charles III",
       "body": "The principles are fairly philosophical, but acknowledge anxieties about AI.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -205,7 +225,7 @@
       "title": "Digital tax is ‘peanuts’ for Big Tech, EU competition chief says",
       "body": "“Let’s not blink,” Teresa Ribera says as EU prepares 3% tax on tech giants.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -215,7 +235,7 @@
       "title": "Dire US encryption warnings leave Europe out of the loop",
       "body": "American AI companies can’t stop delivering unpleasant surprises to Europe.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "US"
@@ -225,7 +245,7 @@
       "title": "European and US tech lobbies join forces to block EU digital tax",
       "body": "A concerted pushback has been launched against European Council president António Costa’s proposal to generate €5B for EU budget.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Fine",
@@ -236,7 +256,7 @@
       "title": "EU Commission networks go down, leaving officials in digital limbo",
       "body": "“It’s not slowness. It doesn’t work,” an official said after an internal message warned of IT slowdowns.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -246,7 +266,7 @@
       "title": "Big Tech urges encryption overhaul over AI threat",
       "body": "Amazon, Apple, Google, Microsoft and others urged a faster switch to post-quantum encryption, which the EU also wants to adopt by 2030.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -256,7 +276,7 @@
       "title": "Make the EU ETS work for affordable energy",
       "body": "The EU ETS review should protect households from rising heating bills, keep electricity affordable for industry and secure predictable funding for investment in cleaner energy.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -266,7 +286,7 @@
       "title": "Europe’s ‘nudifier’ ban tests limits of policing AI-powered internet",
       "body": "The move threatens to expose gaps in Brussels and with national regulators in how EU AI rules are enforced.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -276,30 +296,10 @@
       "title": "Tusk says Israeli spyware firm had ‘full access’ to Polish surveillance data",
       "body": "The Polish prime minister said an inquiry into the Pegasus spyware confirms his “worst suspicions” about surveillance during his time as EU Council president.",
       "source": "Politico Tech",
-      "date": "10 December 2026",
+      "date": "11 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
-      ]
-    },
-    {
-      "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
-      "body": "Discoveries made by Anthropic’s AI could foreshadow future vulnerabilities in post-quantum encryption standards, but don’t have real-world consequences today.",
-      "source": "Politico Tech",
-      "date": "10 December 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "Regulatory"
-      ]
-    },
-    {
-      "title": "Anthropic delays pretraining of its next models by at least 6 weeks",
-      "body": "Anthropic CEO Dario Amodei announced the move in a blog post as researchers sound the alarm on AI’s ability to autonomously create future models.",
-      "source": "Politico Tech",
-      "date": "10 December 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "Regulatory"
       ]
     }
   ]

@@ -2,7 +2,7 @@
 title: Meta launches AI assistant Muse in EU
 category: regulatory
 source: Politico Tech
-date: 10 December 2026
+date: 11 December 2026
 url: https://www.politico.eu/section/technology/
 tags: AI / Antitrust, EU
 ---

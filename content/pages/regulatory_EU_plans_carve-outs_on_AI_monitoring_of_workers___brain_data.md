@@ -2,7 +2,7 @@
 title: EU plans carve-outs on AI monitoring of workers’ ‘brain data’
 category: regulatory
 source: Politico Tech
-date: 10 December 2026
+date: 11 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

@@ -2,7 +2,7 @@
 title: Tusk says Israeli spyware firm had ‘full access’ to Polish surveillance data
 category: regulatory
 source: Politico Tech
-date: 10 December 2026
+date: 11 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---
