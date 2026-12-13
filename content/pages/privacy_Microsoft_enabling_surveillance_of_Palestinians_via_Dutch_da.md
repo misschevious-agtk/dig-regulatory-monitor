@@ -2,7 +2,7 @@
 title: Microsoft enabling surveillance of Palestinians via Dutch data center, complaint claims
 category: privacy
 source: Politico Tech
-date: 12 December 2026
+date: 13 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Data & Privacy, Under Investigation, NL
 ---

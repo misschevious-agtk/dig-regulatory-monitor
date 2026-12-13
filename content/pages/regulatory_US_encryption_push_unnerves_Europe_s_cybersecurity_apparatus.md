@@ -2,7 +2,7 @@
 title: US encryption push unnerves Europe’s cybersecurity apparatus
 category: regulatory
 source: Politico Tech
-date: 12 December 2026
+date: 13 December 2026
 url: https://www.politico.eu/section/technology/
 tags: US
 ---

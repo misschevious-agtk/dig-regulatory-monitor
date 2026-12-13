@@ -2,7 +2,7 @@
 title: Bill clamping down on chipmaking equipment could slip to next year, senator says
 category: regulatory
 source: Politico Tech
-date: 12 December 2026
+date: 13 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---
