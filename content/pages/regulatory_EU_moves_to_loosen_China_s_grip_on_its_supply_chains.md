@@ -2,7 +2,7 @@
 title: EU moves to loosen China’s grip on its supply chains
 category: regulatory
 source: Politico Tech
-date: 13 December 2026
+date: 15 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

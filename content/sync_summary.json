@@ -1,11 +1,10 @@
 {
-  "last_sync": "2026-12-13T21:05:34.589218Z",
+  "last_sync": "2026-12-15T01:00:19.900227Z",
   "changed_files": [
-    "ai_EU_ministers_call_for_global_AI_safety_pact_after_new_Anthro.md",
-    "privacy_Chip_industry_pays_the_price_as_Nvidia_fallout_mounts.md",
+    "competition_Australia_s_social_media_ban_was_a_watershed__but_it_s_alrea.md",
     "privacy_Europe_prepared_for_Trump_s_next_trade_attack__It_actually_c.md",
-    "privacy_Macron__waiting_for_clarification__from_US_on_Nvidia_s_Huang.md",
     "privacy_Microsoft_enabling_surveillance_of_Palestinians_via_Dutch_da.md",
+    "privacy_UN_expert_warns_about_risks_of_Big_Tech_s__undue_influence__.md",
     "privacy__Exceptionally_unwise___Dutch_PM_slams_US_bill_on_chip_expor.md",
     "privacy__Ridiculous___French_tech_titans_lash_out_at_Silicon_Valley_.md",
     "regulatory_Big_Tech_sets_new_AI__principles__with_King_Charles_III.md",
@@ -15,24 +14,25 @@
     "regulatory_Dire_US_encryption_warnings_leave_Europe_out_of_the_loop.md",
     "regulatory_EU_Commission_networks_go_down__leaving_officials_in_digital.md",
     "regulatory_EU_brings_Amazon_and_Microsoft_cloud_businesses_under_its_Bi.md",
+    "regulatory_EU_budget_summit_postponed.md",
     "regulatory_EU_moves_to_loosen_China_s_grip_on_its_supply_chains.md",
     "regulatory_EU_plans_carve-outs_on_AI_monitoring_of_workers___brain_data.md",
     "regulatory_EU_readies_new_trade_shield_in_case_China_talks_fail.md",
     "regulatory_Encryption_crisis_sparks_warning_over_Europe_s_digital_ID.md",
-    "regulatory_Europe_s__nudifier__ban_tests_limits_of_policing_AI-powered_.md",
     "regulatory_European_and_US_tech_lobbies_join_forces_to_block_EU_digital.md",
-    "regulatory_Make_the_EU_ETS_work_for_affordable_energy.md",
+    "regulatory_Germany_s_army_wants_to_fight_at_Ukraine_s_speed__Its_bureau.md",
+    "regulatory_Macron_calls_for_massive_AI_military_investments_to_prepare_.md",
     "regulatory_Meta_launches_AI_assistant_Muse_in_EU.md",
-    "regulatory_Tusk_says_Israeli_spyware_firm_had__full_access__to_Polish_s.md",
     "regulatory_US_encryption_push_unnerves_Europe_s_cybersecurity_apparatus.md",
-    "regulatory_US_lawmakers_push_back_against_proposed_EU_tech_tax.md"
+    "regulatory_Von_der_Leyen__Costa_to_meet_China_s_Xi_Jinping_Sunday.md",
+    "regulatory_World_leaders_warn_of_AI-driven_catastrophe_within_months__p.md"
   ],
   "total_changed": 25,
-  "total_articles": 24,
+  "total_articles": 25,
   "by_category": {
-    "competition": 0,
-    "privacy": 6,
+    "competition": 1,
+    "privacy": 5,
     "ip": 0,
-    "regulatory": 18
+    "regulatory": 19
   }
 }

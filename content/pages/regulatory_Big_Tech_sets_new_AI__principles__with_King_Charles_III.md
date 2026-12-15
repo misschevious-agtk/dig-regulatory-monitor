@@ -2,7 +2,7 @@
 title: Big Tech sets new AI ‘principles’ with King Charles III
 category: regulatory
 source: Politico Tech
-date: 13 December 2026
+date: 15 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---
