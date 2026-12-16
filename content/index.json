@@ -1,6 +1,17 @@
 {
   "trending": [
     {
+      "title": "EU and India sign landmark trade deal",
+      "body": "Nearly two decades in the making, the pact brings Brussels and New Delhi closer as they navigate trade tensions with the U.S. and China.",
+      "source": "Politico Tech",
+      "date": "16 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "DMA",
+        "EU"
+      ]
+    },
+    {
       "title": "Australia’s social media ban was a watershed, but it’s already outdated",
       "body": "One year since Canberra’s landmark ban, scores of countries are pushing further to force Big Tech to limit the negative impact of their platforms on kids.",
       "source": "Politico Tech",
@@ -12,13 +23,13 @@
       ]
     },
     {
-      "title": "US trade chief dismisses UK leadership on AI at G20",
-      "body": "“I don’t think the U.K. really has a huge role to play in this, right?” Jamieson Greer tells POLITICO.",
+      "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
+      "body": "The legislation aims to restrict China’s access to advanced chipmaking technology — but could create major problems for European semiconductor suppliers, including Dutch giant ASML.",
       "source": "Politico Tech",
       "date": "16 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
-        "UK"
+        "NL"
       ]
     },
     {
@@ -42,19 +53,20 @@
         "Under Investigation",
         "NL"
       ]
-    },
+    }
+  ],
+  "competition": [
     {
-      "title": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
-      "body": "The MATCH Act could create major problems for the European semiconductor supply chain, including the Netherlands’ tech giant ASML.",
+      "title": "EU and India sign landmark trade deal",
+      "body": "Nearly two decades in the making, the pact brings Brussels and New Delhi closer as they navigate trade tensions with the U.S. and China.",
       "source": "Politico Tech",
       "date": "16 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
-        "US"
+        "DMA",
+        "EU"
       ]
-    }
-  ],
-  "competition": [
+    },
     {
       "title": "Australia’s social media ban was a watershed, but it’s already outdated",
       "body": "One year since Canberra’s landmark ban, scores of countries are pushing further to force Big Tech to limit the negative impact of their platforms on kids.",
@@ -69,13 +81,13 @@
   ],
   "privacy": [
     {
-      "title": "US trade chief dismisses UK leadership on AI at G20",
-      "body": "“I don’t think the U.K. really has a huge role to play in this, right?” Jamieson Greer tells POLITICO.",
+      "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
+      "body": "The legislation aims to restrict China’s access to advanced chipmaking technology — but could create major problems for European semiconductor suppliers, including Dutch giant ASML.",
       "source": "Politico Tech",
       "date": "16 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
-        "UK"
+        "NL"
       ]
     },
     {
@@ -119,20 +131,30 @@
       "tags": [
         "FR"
       ]
-    },
-    {
-      "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress.",
-      "body": "A bipartisan U.S. push to tighten chip export controls threatens Europe’s top semiconductor firms. Brussels is getting little help from the White House.",
-      "source": "Politico Tech",
-      "date": "16 December 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "Regulatory"
-      ]
     }
   ],
   "ip": [],
   "regulatory": [
+    {
+      "title": "EU, UK sanction Russia over hybrid attacks",
+      "body": "Brussels targets Kremlin officials, propaganda networks and a video game developer, while London sanctions a Russian intelligence unit over an attack on Britain’s energy sector.",
+      "source": "Politico Tech",
+      "date": "16 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "UK"
+      ]
+    },
+    {
+      "title": "Brussels says France can press ahead with under-15 social media ban proposal",
+      "body": "PARIS — The European Commission said Monday that France can proceed with its bill restricting social media access for under-15s while Brussels negotiates its own EU-wide rules …",
+      "source": "Politico Tech",
+      "date": "16 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "EU"
+      ]
+    },
     {
       "title": "US lawmakers push back against proposed EU tech tax",
       "body": "A bipartisan letter from US House members wants António Costa to take the digital levy out of the latest EU budget proposal.",
@@ -291,27 +313,6 @@
       "date": "16 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
-        "EU"
-      ]
-    },
-    {
-      "title": "Dire US encryption warnings leave Europe out of the loop",
-      "body": "American AI companies can’t stop delivering unpleasant surprises to Europe.",
-      "source": "Politico Tech",
-      "date": "16 December 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "US"
-      ]
-    },
-    {
-      "title": "European and US tech lobbies join forces to block EU digital tax",
-      "body": "A concerted pushback has been launched against European Council president António Costa’s proposal to generate €5B for EU budget.",
-      "source": "Politico Tech",
-      "date": "16 December 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "Fine",
         "EU"
       ]
     }
