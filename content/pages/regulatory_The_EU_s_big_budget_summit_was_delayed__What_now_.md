@@ -2,7 +2,7 @@
 title: The EU’s big budget summit was delayed. What now?
 category: regulatory
 source: Politico Tech
-date: 16 December 2026
+date: 17 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---

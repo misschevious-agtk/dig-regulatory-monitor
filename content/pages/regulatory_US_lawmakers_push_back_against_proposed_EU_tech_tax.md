@@ -2,7 +2,7 @@
 title: US lawmakers push back against proposed EU tech tax
 category: regulatory
 source: Politico Tech
-date: 16 December 2026
+date: 17 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

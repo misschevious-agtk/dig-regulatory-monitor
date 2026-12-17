@@ -2,7 +2,7 @@
 title: ‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls
 category: privacy
 source: Politico Tech
-date: 16 December 2026
+date: 17 December 2026
 url: https://www.politico.eu/section/technology/
 tags: US
 ---
