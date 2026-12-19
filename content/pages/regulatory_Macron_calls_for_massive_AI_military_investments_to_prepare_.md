@@ -2,7 +2,7 @@
 title: Macron calls for massive AI military investments to prepare for ‘new age of war’
 category: regulatory
 source: Politico Tech
-date: 18 December 2026
+date: 19 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---

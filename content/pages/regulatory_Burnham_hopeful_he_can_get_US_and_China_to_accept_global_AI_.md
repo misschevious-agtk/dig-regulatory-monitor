@@ -2,7 +2,7 @@
 title: Burnham hopeful he can get US and China to accept global AI agenda
 category: regulatory
 source: Politico Tech
-date: 18 December 2026
+date: 19 December 2026
 url: https://www.politico.eu/section/technology/
 tags: UK
 ---

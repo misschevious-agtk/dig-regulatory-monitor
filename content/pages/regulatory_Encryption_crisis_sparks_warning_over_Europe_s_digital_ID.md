@@ -2,7 +2,7 @@
 title: Encryption crisis sparks warning over Europe’s digital ID
 category: regulatory
 source: Politico Tech
-date: 18 December 2026
+date: 19 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

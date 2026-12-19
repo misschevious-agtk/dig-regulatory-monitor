@@ -2,7 +2,7 @@
 title: EU readies new trade shield in case China talks fail
 category: regulatory
 source: Politico Tech
-date: 18 December 2026
+date: 19 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---
