@@ -2,7 +2,7 @@
 title: World leaders warn of AI-driven catastrophe within months, possibly weeks
 category: regulatory
 source: Politico Tech
-date: 19 December 2026
+date: 20 December 2026
 url: https://www.politico.eu/section/technology/
 tags: DE
 ---
