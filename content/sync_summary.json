@@ -1,10 +1,9 @@
 {
-  "last_sync": "2026-12-20T11:49:12.409895Z",
+  "last_sync": "2026-12-21T14:37:46.235129Z",
   "changed_files": [
-    "ai_EU_can_t_be__kept_in_the_dark__about_AI_risks__new_finance_w.md",
     "competition_Australia_s_social_media_ban_was_a_watershed__but_it_s_alrea.md",
+    "competition_Von_der_Leyen_and_Modi_sign_landmark_EU-India_trade_deal.md",
     "privacy_Dutch_leader_Jetten_will_lobby_Trump_to_block_chip_export_co.md",
-    "privacy_Microsoft_enabling_surveillance_of_Palestinians_via_Dutch_da.md",
     "privacy_UN_expert_warns_about_risks_of_Big_Tech_s__undue_influence__.md",
     "privacy_US_trade_chief_dismisses_UK_leadership_on_AI_at_G20.md",
     "regulatory_Brussels_says_France_can_press_ahead_with_under-15_social_me.md",
@@ -15,10 +14,11 @@
     "regulatory_EU_lawmakers_condemn__double_standards____coercion__in_US_MA.md",
     "regulatory_EU_moves_to_loosen_China_s_grip_on_its_supply_chains.md",
     "regulatory_EU_plans_carve-outs_on_AI_monitoring_of_workers___brain_data.md",
-    "regulatory_EU_readies_new_trade_shield_in_case_China_talks_fail.md",
     "regulatory_EU_seeks_limits_on_AI_running_the_workplace.md",
     "regulatory_Encryption_crisis_sparks_warning_over_Europe_s_digital_ID.md",
+    "regulatory_Europe_s_US_charm_offensive_faces_reality_check.md",
     "regulatory_Germany_s_army_wants_to_fight_at_Ukraine_s_speed__Its_bureau.md",
+    "regulatory_How_David_Lisnard_used_social_media_to_barge_into_the_French.md",
     "regulatory_Macron_calls_for_massive_AI_military_investments_to_prepare_.md",
     "regulatory_Meta_launches_AI_assistant_Muse_in_EU.md",
     "regulatory_The_EU_s_big_budget_summit_was_delayed__What_now_.md",
@@ -28,11 +28,11 @@
     "regulatory_World_leaders_warn_of_AI-driven_catastrophe_within_months__p.md"
   ],
   "total_changed": 25,
-  "total_articles": 24,
+  "total_articles": 25,
   "by_category": {
-    "competition": 1,
-    "privacy": 4,
+    "competition": 2,
+    "privacy": 3,
     "ip": 0,
-    "regulatory": 19
+    "regulatory": 20
   }
 }
