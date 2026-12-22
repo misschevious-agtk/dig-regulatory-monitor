@@ -2,7 +2,7 @@
 title: Dutch leader Jetten will lobby Trump to block chip export control bill
 category: privacy
 source: Politico Tech
-date: 21 December 2026
+date: 22 December 2026
 url: https://www.politico.eu/section/technology/
 tags: NL
 ---

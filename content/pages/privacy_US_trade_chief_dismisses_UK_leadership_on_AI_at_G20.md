@@ -2,7 +2,7 @@
 title: US trade chief dismisses UK leadership on AI at G20
 category: privacy
 source: Politico Tech
-date: 21 December 2026
+date: 22 December 2026
 url: https://www.politico.eu/section/technology/
 tags: UK
 ---

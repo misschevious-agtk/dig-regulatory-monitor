@@ -2,7 +2,7 @@
 title: Von der Leyen and Modi sign landmark EU-India trade deal
 category: competition
 source: Politico Tech
-date: 21 December 2026
+date: 22 December 2026
 url: https://www.politico.eu/section/technology/
 tags: DMA, EU
 ---
