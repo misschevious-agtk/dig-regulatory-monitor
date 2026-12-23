@@ -4,7 +4,7 @@
       "title": "Von der Leyen and Modi sign landmark EU-India trade deal",
       "body": "Nearly two decades in the making, the pact brings Brussels and New Delhi closer as they navigate trade tensions with the U.S. and China.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "DMA",
@@ -15,7 +15,7 @@
       "title": "Australia’s social media ban was a watershed, but it’s already outdated",
       "body": "One year since Canberra’s landmark ban, scores of countries are pushing further to force Big Tech to limit the negative impact of their platforms on kids.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "DMA",
@@ -26,7 +26,7 @@
       "title": "US trade chief dismisses UK leadership on AI at G20",
       "body": "“I don’t think the U.K. really has a huge role to play in this, right?” Jamieson Greer tells POLITICO.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "UK"
@@ -36,7 +36,7 @@
       "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
       "body": "The legislation aims to restrict China’s access to advanced chipmaking technology — but could create major problems for European semiconductor suppliers, including Dutch giant ASML.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "NL"
@@ -46,7 +46,7 @@
       "title": "UN expert warns about risks of Big Tech’s ‘undue influence’ on Irish regulators",
       "body": "The appointment of former Meta lobbyist as one of three members of Ireland’s Data Protection Commission has ignited criticism from civil society.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Data & Privacy"
@@ -58,7 +58,7 @@
       "title": "Von der Leyen and Modi sign landmark EU-India trade deal",
       "body": "Nearly two decades in the making, the pact brings Brussels and New Delhi closer as they navigate trade tensions with the U.S. and China.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "DMA",
@@ -69,7 +69,7 @@
       "title": "Australia’s social media ban was a watershed, but it’s already outdated",
       "body": "One year since Canberra’s landmark ban, scores of countries are pushing further to force Big Tech to limit the negative impact of their platforms on kids.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "DMA",
@@ -82,7 +82,7 @@
       "title": "US trade chief dismisses UK leadership on AI at G20",
       "body": "“I don’t think the U.K. really has a huge role to play in this, right?” Jamieson Greer tells POLITICO.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "UK"
@@ -92,7 +92,7 @@
       "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
       "body": "The legislation aims to restrict China’s access to advanced chipmaking technology — but could create major problems for European semiconductor suppliers, including Dutch giant ASML.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "NL"
@@ -102,7 +102,7 @@
       "title": "UN expert warns about risks of Big Tech’s ‘undue influence’ on Irish regulators",
       "body": "The appointment of former Meta lobbyist as one of three members of Ireland’s Data Protection Commission has ignited criticism from civil society.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Data & Privacy"
@@ -112,20 +112,41 @@
   "ip": [],
   "regulatory": [
     {
-      "title": "Europe’s US charm offensive faces reality check",
-      "body": "EU lawmakers will head to Washington to talk trade, AI and Ukraine, but are unsure what reception they will receive.",
+      "title": "‘Living Y2K every day’: World prepares for AI to unravel the internet",
+      "body": "As 2027 arrives, cyber defenders say they’re being overwhelmed with AI-driven attacks.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
+        "Regulatory"
+      ]
+    },
+    {
+      "title": "EU slaps TikTok with record €1.9 billion fine over addictive design",
+      "body": "The Commission has also ordered TikTok to disable infinite scrolling and default video autoplay.",
+      "source": "Politico Tech",
+      "date": "23 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "Fine",
         "EU"
+      ]
+    },
+    {
+      "title": "Europe gets second chance to head off US chip curbs",
+      "body": "Europe has won a reprieve on the MATCH Act — but may still lack the political clout in Washington to stop it.",
+      "source": "Politico Tech",
+      "date": "23 December 2026",
+      "url": "https://www.politico.eu/section/technology/",
+      "tags": [
+        "US"
       ]
     },
     {
       "title": "How David Lisnard used social media to barge into the French presidential race",
       "body": "The mayor of Cannes’ online campaign is a playbook for populist candidates.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -135,7 +156,7 @@
       "title": "EU lawmakers condemn ‘double standards,’ ‘coercion’ in US MATCH Act",
       "body": "Washington wants to constrain China’s ability to produce advanced chips for AI and military uses, but MEPs see “extra-territoriality on steroids.”",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -145,7 +166,7 @@
       "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
       "body": "Germany’s Friedrich Merz, invoking the Pearl Harbor surprise attacks, said “the situation could completely spiral out of control.”",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "DE"
@@ -155,7 +176,7 @@
       "title": "EU seeks limits on AI running the workplace",
       "body": "The bloc is debating new measures to ensure that humans stay in control as AI threatens to radically alter the labor market — or even replace humans altogether.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -165,7 +186,7 @@
       "title": "Burnham hopeful he can get US and China to accept global AI agenda",
       "body": "UK prime minister warns the world needs AI guardrails “pretty much now.”",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "UK"
@@ -175,7 +196,7 @@
       "title": "EU, UK sanction Russia over hybrid attacks",
       "body": "Brussels targets Kremlin officials, propaganda networks and a video game developer, while London sanctions a Russian intelligence unit over an attack on Britain’s energy sector.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "UK"
@@ -185,7 +206,7 @@
       "title": "Brussels says France can press ahead with under-15 social media ban proposal",
       "body": "PARIS — The European Commission said Monday that France can proceed with its bill restricting social media access for under-15s while Brussels negotiates its own EU-wide rules …",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -195,7 +216,7 @@
       "title": "US lawmakers push back against proposed EU tech tax",
       "body": "A bipartisan letter from US House members wants António Costa to take the digital levy out of the latest EU budget proposal.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -205,7 +226,7 @@
       "title": "The EU’s big budget summit was delayed. What now?",
       "body": "António Costa’s bid to clinch a deal on the budget by year-end was thwarted. The extra time will only add further uncertainty, diplomats say.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -215,7 +236,7 @@
       "title": "Von der Leyen, Costa to meet China’s Xi Jinping Sunday",
       "body": "The rendezvous comes on the heels of a new EU trade defense package unveiled this week, aimed squarely at China.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -225,7 +246,7 @@
       "title": "Macron calls for massive AI military investments to prepare for ‘new age of war’",
       "body": "“We are entering a new era,” the French president said.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "Regulatory"
@@ -235,7 +256,7 @@
       "title": "EU budget summit postponed",
       "body": "The talks, scheduled for Dec. 17, will now take place in the new year.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -245,7 +266,7 @@
       "title": "EU moves to loosen China’s grip on its supply chains",
       "body": "Brussels wants to reduce Europe’s reliance on single suppliers and make it easier to retaliate against hostile trade actions.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -255,7 +276,7 @@
       "title": "Germany’s army wants to fight at Ukraine’s speed. Its bureaucrats have other ideas.",
       "body": "Internal documents show the ambition to create a German drone regiment modeled  on Ukraine’s experience is clashing with traditional procurement.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "DE"
@@ -265,7 +286,7 @@
       "title": "Encryption crisis sparks warning over Europe’s digital ID",
       "body": "EU shouldn’t spend money on “technology that can be hackable by Russia right away,” says Estonian minister.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -275,7 +296,7 @@
       "title": "EU plans carve-outs on AI monitoring of workers’ ‘brain data’",
       "body": "Employers could use brain-scanning devices to monitor fatigue, but not a worker’s productivity, under drafts of the upcoming Quality Jobs Act.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
         "EU"
@@ -285,30 +306,9 @@
       "title": "EU brings Amazon and Microsoft cloud businesses under its Big Tech law",
       "body": "Brussels acts as the Trump administration targets EU digital enforcement.",
       "source": "Politico Tech",
-      "date": "22 December 2026",
+      "date": "23 December 2026",
       "url": "https://www.politico.eu/section/technology/",
       "tags": [
-        "EU"
-      ]
-    },
-    {
-      "title": "US encryption push unnerves Europe’s cybersecurity apparatus",
-      "body": "Digital security may ultimately wind up fully in Washington’s hands.",
-      "source": "Politico Tech",
-      "date": "22 December 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "US"
-      ]
-    },
-    {
-      "title": "Meta launches AI assistant Muse in EU",
-      "body": "The European Commission said Meta had informed it in advance of Muse’s release in the EU.",
-      "source": "Politico Tech",
-      "date": "22 December 2026",
-      "url": "https://www.politico.eu/section/technology/",
-      "tags": [
-        "AI / Antitrust",
         "EU"
       ]
     }

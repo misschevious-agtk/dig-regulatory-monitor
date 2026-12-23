@@ -2,7 +2,7 @@
 title: How David Lisnard used social media to barge into the French presidential race
 category: regulatory
 source: Politico Tech
-date: 22 December 2026
+date: 23 December 2026
 url: https://www.politico.eu/section/technology/
 tags: Regulatory
 ---

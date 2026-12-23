@@ -2,7 +2,7 @@
 title: EU, UK sanction Russia over hybrid attacks
 category: regulatory
 source: Politico Tech
-date: 22 December 2026
+date: 23 December 2026
 url: https://www.politico.eu/section/technology/
 tags: UK
 ---
