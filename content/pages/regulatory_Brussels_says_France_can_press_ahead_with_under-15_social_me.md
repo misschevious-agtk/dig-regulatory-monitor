@@ -2,7 +2,7 @@
 title: Brussels says France can press ahead with under-15 social media ban proposal
 category: regulatory
 source: Politico Tech
-date: 23 December 2026
+date: 24 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---
