@@ -2,7 +2,7 @@
 title: Von der Leyen, Costa to meet China’s Xi Jinping Sunday
 category: regulatory
 source: Politico Tech
-date: 24 December 2026
+date: 25 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---
