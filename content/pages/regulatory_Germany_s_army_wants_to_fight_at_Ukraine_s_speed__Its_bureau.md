@@ -2,7 +2,7 @@
 title: Germany’s army wants to fight at Ukraine’s speed. Its bureaucrats have other ideas.
 category: regulatory
 source: Politico Tech
-date: 25 December 2026
+date: 26 December 2026
 url: https://www.politico.eu/section/technology/
 tags: DE
 ---

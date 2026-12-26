@@ -2,7 +2,7 @@
 title: Britain to consider ‘new options’ for EU relationship, says Andy Burnham
 category: regulatory
 source: Politico Tech
-date: 25 December 2026
+date: 26 December 2026
 url: https://www.politico.eu/section/technology/
 tags: EU
 ---

@@ -2,7 +2,7 @@
 title: Australia’s social media ban was a watershed, but it’s already outdated
 category: competition
 source: Politico Tech
-date: 25 December 2026
+date: 26 December 2026
 url: https://www.politico.eu/section/technology/
 tags: DMA, EU
 ---
